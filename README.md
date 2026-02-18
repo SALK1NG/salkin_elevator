@@ -9,6 +9,8 @@ Ein modernes und effizientes Fahrstuhl-System für FiveM (ESX). Nutzt `ox_target
 *   **Flüssige Übergänge:** Cinematic Screen-Fade während der Teleportation.
 *   **Performance:** 0.00ms im Idle, da alles über Zonen-Interaktionen läuft.
 
+<img width="905" height="737" alt="image" src="https://github.com/user-attachments/assets/be611049-31a9-4e16-ab8c-ef0b06619fbf" />
+
 ## 🛠 Anforderungen
 *   [es_extended](https://github.com/esx-framework/es_extended)
 *   [ox_target](https://github.com/overextended/ox_target)
